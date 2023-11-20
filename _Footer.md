@@ -1,1 +1,1 @@
-_**Made By [IPandral](https://github.com/IPandral)**_
+_**Created By [IPandral](https://github.com/IPandral)**_
